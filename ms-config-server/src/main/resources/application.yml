@@ -1,0 +1,21 @@
+server:
+  port: 7070
+
+spring:
+  application:
+    name: config-server
+  security:
+    user:
+      name: root
+      password: 123456
+  cloud:
+    config:
+      server:
+        git:
+          # Repositorio con la carpeta config-data
+          uri: https://github.com/Arnold1Salca/UNAJIngSoftware.git
+          searchPaths: config-data
+          default-label: main
+          # Si el repositorio es privado, descomenta y usa tu usuario y un token de GitHub:
+          # username: TU_USUARIO
+          # password: TU_TOKEN
